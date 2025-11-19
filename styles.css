@@ -1,0 +1,9 @@
+.ratings-box {
+  background: rgba(0, 0, 0, 0.75);
+  color: #fff;
+  padding: 6px 10px;
+  margin-top: 6px;
+  border-radius: 6px;
+  font-size: 14px;
+  display: inline-block;
+}
